@@ -4,15 +4,46 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#f7f9f6" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-WOFBGh3TEyGHia6QBygQFB2Qm9fIEGLP77899y0/YUo='; style-src 'sha256-Ezpz6/R6JetmwLVJi1jACGiAE/bAmJkRH+GI24zQlrQ='; img-src data: blob:; connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-t2/BNlhfKLB5wfk2IMaiXvdj9Hxx7wket1e1s1qToD4='; style-src 'sha256-8Hr0u3szf+0wsq4H6uBocevjADx8FB2dT+5oVo2ODC4='; img-src data: blob:; connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
   <meta name="description" content="スマホ画面のスクリーンショットに番号と説明を加えて、家族に伝わる操作カードを作る無料ツール。画像は端末の中だけで処理します。" />
   <title>スマホ操作カードメーカー | かんたん3ステップで説明画像</title>
   <style>:root{--ink:#263c39;--body:#465c57;--green:#007e68;--green-dark:#00624f;--wash:#f7f9f6;--white:#fff;--line:#e0e8e1;--soft:#edf5ef;--muted:#6b837c;--shadow:0 15px 50px rgba(24,62,49,.055)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--wash);color:var(--body);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}button,textarea,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.48;cursor:not-allowed}button:focus-visible,a:focus-visible,label:focus-visible,textarea:focus-visible{outline:3px solid #56bda9;outline-offset:3px}h1,h2,h3,p{margin-top:0}h1,h2,h3,strong{color:var(--ink)}.content-width{width:min(1130px,calc(100% - 48px));margin-inline:auto}.site-header{background:#fff;border-bottom:1px solid var(--line)}.header-inner{width:min(1190px,calc(100% - 48px));margin:auto;min-height:73px;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{text-decoration:none;color:var(--ink);font-size:17px;font-weight:850;letter-spacing:-.045em;display:flex;align-items:center;gap:10px;white-space:nowrap}.brand-accent{color:var(--green)}.brand-symbol{width:31px;height:31px;border-radius:9px;background:var(--green);color:white;display:grid;place-items:center;font-size:26px;font-weight:500;line-height:1}.header-side{display:flex;align-items:center;gap:24px}.privacy-pill{font-size:12px;color:var(--green-dark);font-weight:750;background:#edf7f1;padding:7px 12px;border-radius:999px;white-space:nowrap}.dot{display:inline-block;background:#1fa882;width:7px;height:7px;border-radius:50%;margin-right:4px}.header-help{font-size:13px;color:var(--ink);font-weight:650;text-decoration:none}.intro{text-align:center;padding:55px 0 35px}.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:850;letter-spacing:.09em;color:var(--green)}.small-star{font-size:20px;line-height:1}.intro h1{font-size:clamp(32px,4.3vw,50px);line-height:1.45;letter-spacing:-.075em;margin:14px 0 14px;font-weight:900}.intro h1 em{font-style:normal;color:var(--green)}.lede{font-size:15px;max-width:590px;margin:0 auto 16px}.features{display:flex;justify-content:center;gap:20px;color:#597a6f;font-size:12px;font-weight:650;flex-wrap:wrap}.main-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:23px;align-items:start}.editor-column,.preview-column{min-width:0;display:grid;gap:18px}.panel{background:var(--white);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.step-panel,.edit-panel,.save-panel{padding:25px 26px}.panel-top{display:flex;align-items:center;gap:10px;margin-bottom:13px}.phase{font-size:11px;color:var(--green);font-weight:850;letter-spacing:.09em;background:#ecf7f2;padding:3px 9px;border-radius:5px}.phase-caption{font-size:12px;color:var(--muted);font-weight:750}.panel h2{font-size:19px;line-height:1.45;letter-spacing:-.05em;margin-bottom:7px}.hint{font-size:12px;color:var(--muted);line-height:1.7}.dropzone{min-height:145px;border:2px dashed #aad2bf;background:#f3faf5;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:0;cursor:pointer;transition:.16s}.dropzone:hover,.dropzone.drag-over{border-color:var(--green);background:#e4f6ed}.dropzone .upload-icon{width:34px;height:34px;background:#d7ece1;color:var(--green);border-radius:9px;display:grid;place-items:center;font-size:25px;line-height:1;margin-bottom:10px}.dropzone strong{color:var(--green-dark);font-size:14px}.dropzone span:not(.upload-icon){font-size:11px;color:#6c887d}.dropzone small{font-size:10px;color:#859a91;margin-top:4px}.sample-action{display:flex;align-items:center;justify-content:center;gap:10px;font-size:11px;color:#7b9085;margin-top:11px;flex-wrap:wrap}.text-button{background:none;border:0;padding:3px;color:var(--green);font-weight:800;text-decoration:underline;text-underline-offset:3px}.step-list-head{display:flex;justify-content:space-between;align-items:center;margin:21px 0 10px;font-size:12px}.step-list-head>span{color:var(--muted)}.step-list{display:grid;gap:8px}.empty-steps{border:1px dashed var(--line);border-radius:9px;padding:14px;text-align:center;font-size:12px;color:#82978e}.step-row{display:grid;grid-template-columns:39px minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px;transition:.15s}.step-row.selected{border-color:#70bca6;background:#f0f9f4}.step-thumb{width:39px;height:53px;object-fit:cover;object-position:center top;border-radius:5px;border:1px solid #e2e8e5;background:#fff}.step-meta{text-align:left;min-width:0;border:0;background:none;cursor:pointer;padding:3px 0}.step-meta strong{display:block;font-size:12px}.step-meta small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted);font-size:11px;max-width:250px}.step-actions{display:flex;gap:3px}.tiny-btn{width:27px;height:29px;display:grid;place-items:center;border:1px solid #e0e6e1;border-radius:7px;background:#fff;color:#517266;font-size:14px}.tiny-btn:hover{background:#ecf6f1}.tiny-btn.danger{color:#a55750}.field-label{display:block;font-size:12px;font-weight:800;color:var(--ink);margin:16px 0 7px}textarea{display:block;border:1px solid #cbd8d0;width:100%;border-radius:9px;resize:vertical;padding:12px;min-height:95px;font-size:14px;background:#fff;color:var(--ink)}.field-note{display:flex;justify-content:space-between;font-size:10px;color:#8a9e95;margin-top:5px}.mode-switch{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mode-btn{background:#fff;color:#56776c;font-size:12px;font-weight:750;border:1px solid var(--line);border-radius:9px;padding:10px 5px;min-height:49px}.mode-btn.active{background:#ebf7f1;border-color:#54ad92;color:var(--green-dark)}.mode-glyph{display:inline-grid;vertical-align:middle;place-items:center;width:21px;height:21px;margin-right:5px}.mark-glyph{background:#e66f48;border:2px solid white;outline:1px solid #e66f48;border-radius:50%;color:white;font-size:11px}.mask-glyph{background:#1c2325;border-radius:4px;width:19px;height:15px}.mode-hint{font-size:11px;color:#71897d;background:#f5f8f5;border-radius:8px;padding:9px 11px;margin:10px 0 0}.edit-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.muted-btn{padding:7px 9px;background:#fff;border:1px solid #dbe5df;color:#6a8376;border-radius:7px;font-size:11px;font-weight:600;min-height:38px}.muted-btn:hover{background:#f3f7f4}.replace-line{display:flex;align-items:center;gap:9px;margin-top:19px;flex-wrap:wrap}.replace-label{color:var(--green);text-decoration:underline;cursor:pointer;font-size:12px;font-weight:750}.replace-desc{font-size:10px;color:#82948d}.step-placeholder{background:#f6f8f6;border-radius:9px;text-align:center;font-size:12px;color:#7f948a;padding:23px 10px}.primary-btn,.secondary-btn{display:block;width:100%;border-radius:9px;min-height:48px;font-weight:850;border:1px solid var(--green);font-size:13px}.primary-btn{background:var(--green);color:white;margin:17px 0 9px;box-shadow:0 7px 18px rgba(0,126,104,.12)}.primary-btn:hover:not(:disabled){background:var(--green-dark)}.primary-btn span{font-size:21px;vertical-align:-2px;margin-right:6px}.secondary-btn{background:#fff;color:var(--green);margin-bottom:8px}.secondary-btn:hover:not(:disabled){background:#f3faf6}.plain-link{border:0;background:transparent;font-size:11px;color:#598477;display:block;margin:auto;padding:9px;text-decoration:underline}.safety-note{color:#829289;font-size:10px;background:#fafaf6;padding:11px;margin:13px 0 0;border-radius:7px;line-height:1.7}.preview-panel{padding:25px 26px 15px;position:sticky;top:16px}.preview-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.preview-head h2{margin:7px 0 0;font-size:18px}.view-tag{font-size:10px;border:1px solid #d6e6dc;border-radius:100px;padding:5px 9px;color:#678576;white-space:nowrap}.preview-note{font-size:11px;color:var(--muted);margin:9px 0 17px}.preview-stage{background:#f1f4ee;border-radius:13px;min-height:440px;display:grid;place-items:center;padding:27px 15px 20px;overflow:hidden;background-image:radial-gradient(#dce8de 1px,transparent 1px);background-size:17px 17px}.phone-shell{width:min(100%,285px);background:#242d2c;border:6px solid #242d2c;border-radius:30px;padding:17px 9px 11px;box-shadow:0 18px 40px rgba(0,0,0,.15);position:relative}.phone-notch{height:10px;width:70px;background:#242d2c;position:absolute;left:50%;top:3px;transform:translateX(-50%);border-radius:0 0 12px 12px}.phone-card{background:#fff;border-radius:15px;overflow:hidden;padding:17px 15px 13px}.card-label{display:flex;justify-content:space-between;align-items:center;gap:5px;font-size:9px;color:#9ba9a5}.card-step{font-size:10px;font-weight:900;color:var(--green)}.card-image-wrap{width:100%;margin:10px 0;min-height:194px;background:#ecf1ed;border-radius:9px;overflow:hidden;display:flex;align-items:center;justify-content:center}.card-image-wrap canvas{width:100%;height:auto;display:block;cursor:crosshair;touch-action:none}.card-description{font-size:16px;line-height:1.58;font-weight:850;color:#273c3a;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}.card-bottom{font-size:9px;border-top:1px solid #ecf1ec;padding-top:11px;color:#9daea3}.phone-homebar{background:#7b8582;width:81px;height:4px;border-radius:20px;margin:11px auto 0}.preview-bottom{display:flex;justify-content:space-between;gap:7px;margin-top:14px;font-size:10px;color:#789087}.preview-bottom strong{font-weight:700;color:#496e60}.side-info{display:flex;gap:13px;padding:17px 20px;background:#edf5ef;border:1px solid #deebe0;border-radius:12px}.side-info-icon{font-size:26px}.side-info strong{font-size:12px}.side-info p{font-size:11px;color:#748b7d;margin:4px 0 0}.usage{padding:71px 0}.usage-heading{text-align:center}.usage-heading h2{font-size:24px;letter-spacing:-.05em;margin:8px 0 27px}.usage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.usage-grid article{border:1px solid var(--line);border-radius:13px;padding:22px;background:#fff}.use-num{font-weight:900;font-size:25px;color:#a7cec0}.usage-grid h3{font-size:15px;margin:10px 0}.usage-grid p{font-size:12px;color:#758b80;margin:0}.footer{border-top:1px solid var(--line);background:#fff}.footer-inner{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:75px;font-size:11px;color:#81938a}.footer-bullet{padding:0 6px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(35px);max-width:min(470px,calc(100% - 32px));background:#193e33;color:#fff;padding:12px 19px;border-radius:10px;box-shadow:0 12px 35px #0002;font-size:12px;font-weight:650;pointer-events:none;opacity:0;transition:.24s;z-index:30}.toast.visible{opacity:1;transform:translateX(-50%) translateY(0)}.toast.error{background:#9a3b33}.image-dialog{max-width:min(650px,96vw);max-height:90vh;border:0;border-radius:15px;padding:18px 19px;box-shadow:0 30px 70px #0004;overflow:auto}.image-dialog::backdrop{background:#132a287a}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.dialog-head button{border:0;background:#f0f5f1;border-radius:7px;font-size:25px;min-width:40px;height:40px}.image-dialog p{font-size:12px;margin:5px 0 13px}.image-dialog img{display:block;max-width:100%;height:auto;margin:auto;border:1px solid #e1eae1}
 @media(max-width:870px){.main-layout{grid-template-columns:1fr}.preview-column{grid-row:2}.preview-panel{position:static}.preview-stage{min-height:440px}.intro{padding:37px 0 29px}.usage{padding:50px 0}}@media(max-width:550px){.content-width,.header-inner{width:calc(100% - 28px)}.header-inner{min-height:62px}.brand{font-size:13px;gap:7px}.brand-symbol{width:28px;height:28px}.header-side{gap:5px}.privacy-pill{font-size:9px;padding:5px 7px}.header-help{display:none}.intro h1{font-size:32px}.lede{font-size:13px}.features{gap:7px 15px;font-size:10px}.step-panel,.edit-panel,.save-panel{padding:20px 16px}.preview-panel{padding:20px 15px 14px}.usage-grid{grid-template-columns:1fr}.usage-grid article{padding:17px}.preview-stage{min-height:370px;padding:19px 11px}.phone-shell{width:255px}.footer-inner{align-items:flex-start;flex-direction:column;justify-content:center;padding:14px 0}.step-actions{gap:2px}.tiny-btn{width:26px;height:30px}.edit-actions .muted-btn{flex:1}.mode-btn{font-size:11px}}
+
+@media(max-width:380px){.header-inner{flex-wrap:wrap;justify-content:center;gap:4px;padding:6px 0}}
+@media(max-width:870px){
+.preview-stage{padding:0;display:block;min-height:0}
+.phone-shell,.phone-card{width:100%;padding:0;border:0;background:white;border-radius:0;box-shadow:none}
+.phone-notch,.phone-homebar{display:none}
+.card-image-wrap{min-height:0;border-radius:0}
+#canvasWrap canvas{touch-action:pan-y pinch-zoom}
+}
+.enlarge,#largeEdit button{font:inherit;font-weight:700;font-size:16px;border:1px solid #bcd5cb;border-radius:10px;min-height:44px;background:white;color:#145343;cursor:pointer}
+.enlarge{width:100%;background:#11634f;color:white;margin:8px 0 12px}
+html:has(#largeEdit[open]){overflow:hidden}
+#largeEdit{width:min(100vw,850px);height:100vh;height:100dvh;max-height:100%;max-width:100%;padding:0;border:0;margin:auto;background:#f4f8f6;color:#183f35}
+#largeEdit[open]{display:flex;flex-direction:column}
+#largeEdit::backdrop{background:#142720bd}
+#largeEdit nav{display:flex;gap:5px;padding:5px 6px;align-items:center}
+#largeEdit button{flex:1;padding:3px}
+#largeEdit button[aria-pressed=true],#largeEdit #done{background:#11634f;color:white}
+#largeEdit button:disabled{opacity:.45}
+#largeEdit #done{flex:none;padding:0 14px}
+#zoomArea{overflow:auto;min-height:0;flex:1;overscroll-behavior:contain;background:#dae5df}
+#zoomArea canvas{display:block;height:auto;touch-action:none}
+#zoomArea.pan canvas{touch-action:pan-x pan-y;cursor:grab}
+#largeHint{font-size:14px;text-align:center;padding:2px 4px 5px}
+#largeEdit nav:last-child{padding-bottom:max(6px,env(safe-area-inset-bottom))}
 </style>
 </head>
 <body id="top">
+<dialog id="largeEdit" aria-label="画像を大きくして編集">
+<nav aria-label="表示倍率"><button data-scale="1">画面幅</button><button data-scale="2">2倍</button><button data-scale="3">3倍</button><button id="done">完了</button></nav>
+<div id="largeHint" role="status"></div>
+<div id="zoomArea"></div>
+<nav aria-label="編集ツール"><button data-tool="pan">移動</button><button data-tool="marker">丸印</button><button data-tool="mask">黒塗り</button><button id="undoBig">元に戻す</button></nav>
+</dialog>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#top" aria-label="スマホ操作カードメーカー・トップ"><span class="brand-symbol" aria-hidden="true">↗</span><span>スマホ操作<span class="brand-accent">カードメーカー</span></span></a>
@@ -53,12 +84,12 @@
             <label for="description" class="field-label">この画面でしてほしいこと</label>
             <textarea id="description" maxlength="500" rows="3" placeholder="例：右上の歯車マークを押します"></textarea>
             <div class="field-note"><span>短い文章ほど伝わりやすくなります</span><span id="descCount">0 / 500</span></div>
-            <span class="field-label mode-title">画像に付ける印</span>
+            <button type="button" class="enlarge" id="big">画像を大きくして編集</button><span class="field-label mode-title">画像に付ける印</span>
             <div class="mode-switch" role="group" aria-label="編集モード">
               <button id="markerMode" type="button" class="mode-btn active" aria-pressed="true"><span class="mode-glyph mark-glyph">1</span> 丸印を付ける</button>
               <button id="maskMode" type="button" class="mode-btn" aria-pressed="false"><span class="mode-glyph mask-glyph"></span> 黒塗りで隠す</button>
             </div>
-            <p id="modeHint" class="mode-hint">右の画像をクリック／タップすると、番号付きの丸印を置けます。</p>
+            <p id="modeHint" class="mode-hint">プレビューの画像をクリック／タップすると、番号付きの丸印を置けます。</p>
             <div class="edit-actions"><button class="muted-btn" type="button" id="removeMarker">丸印を消す</button><button class="muted-btn" type="button" id="removeLastMask">最後の黒塗りを取り消す</button><button class="muted-btn" type="button" id="removeAllMasks">黒塗りをすべて消す</button></div>
             <div class="replace-line"><label class="replace-label" for="replaceInput">画像を差し替える ↗</label><input id="replaceInput" type="file" accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp" hidden/><span class="replace-desc">差し替えると、この画面の印と黒塗りは消えます</span></div>
           </div>
@@ -78,7 +109,7 @@
         <div class="preview-panel panel">
           <div class="preview-head"><div><span class="phase preview-phase">プレビュー</span><h2>こんなカードが作れます</h2></div><span class="view-tag">スマホ向け</span></div>
           <p class="preview-note" id="previewMessage">画像を追加すると、ここに編集画面が表示されます。</p>
-          <div class="preview-stage">
+          <button type="button" class="enlarge" id="big2" hidden>画像を大きくして編集</button><div class="preview-stage">
             <div class="phone-shell">
               <div class="phone-notch" aria-hidden="true"></div>
               <div class="phone-card">
@@ -283,15 +314,20 @@ function update(){renumber();const s=active();
   els.count.textContent=`${state.steps.length} / ${MAX_STEPS} 枚`;
   if(!state.steps.length)els.list.innerHTML='<div class="empty-steps">画像を追加すると、ここに並びます。</div>';
   else els.list.innerHTML=state.steps.map((step,index)=>`<div class="step-row ${step.id===state.activeId?'selected':''}" data-id="${step.id}"><img class="step-thumb" src="${step.image.thumb}" alt="ステップ${step.order}の縮小画像"><button class="step-meta" type="button" data-action="select" data-id="${step.id}" aria-label="ステップ${step.order}を編集"><strong>ステップ ${step.order}</strong><small>${escapeHTML(step.description||step.filename||'説明を入力してください')}</small></button><div class="step-actions"><button class="tiny-btn" type="button" data-action="up" data-id="${step.id}" aria-label="ステップ${step.order}を前へ" ${index===0?'disabled':''}>↑</button><button class="tiny-btn" type="button" data-action="down" data-id="${step.id}" aria-label="ステップ${step.order}を後へ" ${index===state.steps.length-1?'disabled':''}>↓</button><button class="tiny-btn danger" type="button" data-action="remove" data-id="${step.id}" aria-label="ステップ${step.order}を削除">×</button></div></div>`).join('');
-  els.edit.hidden=!s;els.noStep.hidden=!!s;
+  $('big2').hidden=!s;els.edit.hidden=!s;els.noStep.hidden=!!s;
   if(s){if(els.description.value!==s.description)els.description.value=s.description;els.descCount.textContent=`${s.description.length} / 500`;}
   els.marker.classList.toggle('active',state.mode==='marker');els.mask.classList.toggle('active',state.mode==='mask');
   els.marker.setAttribute('aria-pressed',state.mode==='marker'?'true':'false');els.mask.setAttribute('aria-pressed',state.mode==='mask'?'true':'false');
-  els.modeHint.textContent=state.mode==='marker'?'右の画像をクリック／タップすると、番号付きの丸印を置けます。':'右の画像上で、隠したい範囲を指やマウスで囲んでください。';
+  els.modeHint.textContent=state.mode==='marker'?'プレビューの画像をクリック／タップすると、番号付きの丸印を置けます。':'プレビューの画像上で、隠したい範囲を指やマウスで囲んでください。';
+  if(s&&matchMedia('(max-width:870px)').matches){
+    els.modeHint.textContent='「画像を大きくして編集」を押すと、拡大して印を付けられます。';
+    els.previewMessage.textContent='画像をタップすると大きくして編集できます。';
+  }
   els.all.disabled=!s||state.busy;els.one.disabled=!s||state.busy;els.open.disabled=!s||state.busy;
   els.removeMarker.disabled=!s||!s.point;els.removeLastMask.disabled=!s||!s.masks.length;els.removeAllMasks.disabled=!s||!s.masks.length;
   const previewImage=state.steps.length?'選択中の画面を編集中':'サンプルイメージを表示中';
   els.previewStatus.textContent=previewImage;els.previewMessage.textContent=s?`ステップ ${s.order} の画面。${state.mode==='marker'?'丸印を置く位置をタップしてください。':'黒く隠したい場所をドラッグしてください。'}`:'画像を追加すると、ここに編集画面が表示されます。';
+  if(s&&matchMedia('(max-width:870px)').matches)els.previewMessage.textContent='画像をタップすると大きくして編集できます。';
   els.cardStep.textContent=`STEP ${String(s?.order||1).padStart(2,'0')}`;
   els.cardDescription.textContent=s?(s.description||'ここに説明が表示されます。'):'ここをタップすると\n次の画面に進みます。';
   els.maskCount.textContent=`黒塗り ${s?.masks.length||0} 箇所`;
@@ -351,6 +387,40 @@ function listClick(event){const button=event.target.closest('button[data-action]
 }
 async function initSamplePreview(){try{const blob=getBundledSampleBlob();window.__sampleImage=await prepareImage(new File([blob],'サンプル画面.png',{type:'image/png'}));drawPreview();}catch{}}
 function setup(){
+  const dlg=$('largeEdit'), area=$('zoomArea'), hint=$('largeHint'), undo=$('undoBig');
+  let scale=1, tool, history=[];
+  function selectTool(t){
+    tool=t;
+    area.classList.toggle('pan',t==='pan');
+    if(t!=='pan')state.mode=t;
+    dlg.querySelectorAll('[data-tool]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tool===t));
+    hint.textContent=t==='pan'?'指で画像を動かし、丸印か黒塗りを選びます':t==='marker'?'丸印を付ける位置をタップします':'隠したい範囲を斜めになぞります';
+  }
+  function zoom(n,reset=false){
+    const x=(area.scrollLeft+area.clientWidth/2)/els.canvas.offsetWidth;
+    const y=(area.scrollTop+area.clientHeight/2)/els.canvas.offsetHeight;
+    scale=n;
+    els.canvas.style.width=n*100+'%';
+    area.scrollLeft=reset?0:x*els.canvas.offsetWidth-area.clientWidth/2;
+    area.scrollTop=reset?0:y*els.canvas.offsetHeight-area.clientHeight/2;
+    dlg.querySelectorAll('[data-scale]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.scale)===n));
+    if(!reset)selectTool('pan');
+  }
+  function openBig(){
+    if(!active())return;
+    history=[];undo.disabled=true;state.drag=null;
+    dlg.showModal();area.append(els.canvas);zoom(1,true);selectTool(state.mode);drawPreview();
+  }
+  $('big').onclick=$('big2').onclick=openBig;
+  dlg.querySelectorAll('[data-scale]').forEach(b=>b.onclick=()=>zoom(Number(b.dataset.scale)));
+  dlg.querySelectorAll('[data-tool]').forEach(b=>b.onclick=()=>selectTool(b.dataset.tool));
+  $('done').onclick=()=>dlg.close();
+  dlg.onclose=()=>{state.drag=null;els.canvas.style.width='';els.canvasWrap.append(els.canvas);update()};
+  function remember(){
+    let s=active();history.push({point:s.point,masks:s.masks.slice()});undo.disabled=false;
+  }
+  undo.onclick=()=>{if(history.length){Object.assign(active(),history.pop());undo.disabled=!history.length;drawPreview();selectTool(tool)}};
+
   els.input.addEventListener('change',e=>{void addFiles([...e.target.files]);e.target.value='';});
   els.replace.addEventListener('change',e=>{void replaceImage(e.target.files[0]);e.target.value='';});
   els.list.addEventListener('click',listClick);
@@ -359,9 +429,25 @@ function setup(){
   els.removeMarker.addEventListener('click',()=>{if(active()){active().point=null;update();}});
   els.removeLastMask.addEventListener('click',()=>{if(active()){active().masks.pop();update();}});
   els.removeAllMasks.addEventListener('click',()=>{if(active()){active().masks=[];update();}});
-  els.canvas.addEventListener('pointerdown',canvasDown);
-  els.canvas.addEventListener('pointermove',canvasMove);
-  els.canvas.addEventListener('pointerup',canvasUp);
+  els.canvas.addEventListener('pointerdown',e=>{
+    if(!e.isPrimary||e.button>0)return;
+    if(dlg.open){
+      if(tool==='pan')return;
+      if(tool==='marker')remember();
+    }else if(matchMedia('(max-width:870px)').matches)return;
+    canvasDown(e);
+  });
+  els.canvas.addEventListener('click',e=>{if(!dlg.open&&matchMedia('(max-width:870px)').matches)openBig()});
+  els.canvas.addEventListener('pointermove',e=>{if(e.isPrimary)canvasMove(e)});
+  els.canvas.addEventListener('pointerup',e=>{
+    if(!e.isPrimary)return;
+    if(dlg.open&&state.drag){
+      const r=rectBetween(state.drag.start,coord(e));
+      if(r.w>=.012&&r.h>=.012){remember();hint.textContent='黒塗りを追加しました'}
+      else hint.textContent='もう少し広い範囲をなぞってください';
+    }
+    canvasUp(e);
+  });
   els.canvas.addEventListener('pointercancel',()=>{state.drag=null;drawPreview();});
   els.all.addEventListener('click',()=>void saveImage('all'));
   els.one.addEventListener('click',()=>void saveImage('one'));
